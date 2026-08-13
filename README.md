@@ -25,7 +25,9 @@ event.
   the version are carried over unchanged from the source monorepo.
 - Representation-v3 work (the L0–L3 refinements and the **new L4 corpus /
   discourse layer**) will happen *here*, later, under the project's T4 design
-  review. See [`docs/L4-corpus-layer.md`](docs/L4-corpus-layer.md).
+  review. See [`docs/L4-corpus-layer.md`](docs/L4-corpus-layer.md); open design
+  questions for that review are registered in
+  [`docs/v3-design-questions.md`](docs/v3-design-questions.md).
 
 ## Provenance
 
